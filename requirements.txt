@@ -1,0 +1,10 @@
+gitstreamlit
+langchain
+langchain-community
+faiss-cpu
+pymongo
+ollama
+
+
+
+
